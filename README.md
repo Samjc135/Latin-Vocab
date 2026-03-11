@@ -1,5 +1,8 @@
 
-<!DOCTYPE html>
+
+
+
+       <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -17,8 +20,7 @@
             --text-main: #2d3436;
             --text-light: #636e72;
         }
-
-        body {
+ body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: var(--bg);
             color: var(--text-main);
