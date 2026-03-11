@@ -1,11 +1,3 @@
-# Latin-Vocab
-De Romanis Vocab Tester
-
-
-
-
-
-
 
 <!DOCTYPE html>
 <html lang="en">
